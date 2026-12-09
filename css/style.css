@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Google Sans";
+}
+
+:root {
+    --primary-color: #3B2418;
+    --secondary-color: #A66A43;
+    --tertiary-color: #F8F4ED;
+
+    --primary-background: #F8F4ED;
+    --secondary-background: #3B2418;
+    --tertiary-background: #A66A43;
+    --transparent: transparent;
+
+    --primary-border-color: #A66A43;
+    --secondary-border-color: #3B2418;
+    --tertiary-border-color: #D9B98C;
+
+    --primary-placeholder-color: #A66A43;
+
+    --primary-hover-color: #A66A43;
+    --secondary-hover-color: #3B2418;
+
+    --primary-hover-background: #A66A43;
+    --secondary-hover-background: #D9B98C;
+
+    --primary-hover-border: #A66A43;
+    --secondary-hover-border: #3B2418;
+
+    --accent-color: #D9B98C;
+
+    --hover-text: #A66A43;
+}
+
+body {
+    background-color: var(--primary-background);
+}

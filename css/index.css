@@ -1,0 +1,23 @@
+.hero {
+    height: calc(100vh - 70px);
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.hero h1 {
+    color: var(--primary-color);
+    max-width: 600px;
+    font-size: 72px;
+    font-weight: bold;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+.hero p {
+    color: var(--secondary-color);
+    max-width: 600px;
+    line-height: 1.4;
+}

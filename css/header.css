@@ -1,0 +1,44 @@
+#header {
+    background-color: var(--secondary-background);
+    height: 70px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+.logo {
+    color: var(--accent-color);
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    list-style: none;
+}
+.list a {
+    color: var(--tertiary-color);
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.list a:hover {
+    color: var(--accent-color);
+}
+.btn {
+    color: var(--accent-color);
+    background: transparent;
+    width: 42px;
+    height: 42px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
