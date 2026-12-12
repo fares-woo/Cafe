@@ -30,8 +30,8 @@ footer.innerHTML = `
             <h2>Explore</h2>
             <ul class="footer-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#menu">Our coffee</a></li>
-                <li><a href="#footer-contact">Contact</a></li>
+                <li><a href="src/pages/menu/menu.html">Our coffee</a></li>
+                <li><a href="src/pages/contact/contact.html#footer-contact">Contact</a></li>
             </ul>
         </nav>
 
