@@ -1,54 +1,49 @@
 #menu {
-    margin-bottom: 48px;
-    padding: 0 16px;
+    width: min(100% - 48px, 1200px);
+    margin: 0 auto 88px;
 }
 
-#menu .grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px;
+.menu-heading {
+    margin-bottom: 30px;
 }
 
-#menu .card {
-    background-color: var(--tertiary-color);
-    border: 1px solid var(--tertiary-border-color);
-    transition: transform 0.3s ease;
-}
-
-#menu .card:hover {
-    transform: translateY(-5px);
-}
-
-#menu .menu-image {
-    height: 225px;
-    background: linear-gradient(135deg, var(--tertiary-border-color), var(--secondary-color));
-}
-
-#menu .content {
-    padding: 24px;
-}
-
-#menu .content h2 {
-    margin-bottom: 8px;
+.menu-heading h1 {
+    margin-top: 8px;
     color: var(--primary-color);
-    font-size: 24px;
-    text-transform: uppercase;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(42px, 6vw, 64px);
 }
 
-#menu .content p {
+.menu-heading > p:last-child {
+    margin-top: 10px;
     color: var(--secondary-color);
-    font-size: 16px;
-    line-height: 1.4;
+    line-height: 1.7;
 }
 
-@media (max-width: 768px) {
-    #menu .grid {
+#menu .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+#menu .product-card[hidden] {
+    display: none;
+}
+
+@media (max-width: 760px) {
+    #menu .product-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #menu {
+        margin-bottom: 64px;
     }
 }
 
-@media (max-width: 480px) {
-    #menu .grid {
+@media (max-width: 520px) {
+    #menu {
+        width: min(100% - 40px, 600px);
+    }
+
+    #menu .product-grid {
         grid-template-columns: 1fr;
     }
 }

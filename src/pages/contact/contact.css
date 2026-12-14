@@ -72,7 +72,7 @@
     position: relative;
     min-height: 340px;
     overflow: hidden;
-    background: #ead9c3;
+    background: var(--soft-background);
     display: grid;
     place-items: center;
 }
@@ -134,7 +134,7 @@
     z-index: 1;
     width: 16px;
     height: 68px;
-    border-left: 3px solid rgba(59, 36, 24, 0.45);
+    border-left: 3px solid rgba(33, 59, 50, 0.45);
     border-radius: 50%;
     transform: rotate(12deg);
 }
@@ -206,7 +206,7 @@
     width: 42px;
     height: 42px;
     color: var(--primary-color);
-    background: #ead9c3;
+    background: var(--soft-background);
     display: grid;
     place-items: center;
     flex-shrink: 0;
@@ -316,7 +316,7 @@
 .contact-field input:focus,
 .contact-field textarea:focus {
     border-color: var(--secondary-color);
-    box-shadow: 0 0 0 3px rgba(166, 106, 67, 0.16);
+    box-shadow: 0 0 0 3px rgba(93, 116, 104, 0.16);
 }
 
 .contact-submit {

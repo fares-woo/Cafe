@@ -1,44 +1,100 @@
 #header {
     background-color: var(--secondary-background);
-    height: 70px;
-    padding: 0 16px;
+    min-height: 70px;
+    padding: 0 max(24px, calc((100% - 1200px) / 2));
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 24px;
     position: sticky;
     top: 0;
     z-index: 1000;
-    transition: all 0.3s ease;
 }
+
 .logo {
-    color: var(--accent-color);
-    font-weight: bold;
-    text-transform: uppercase;
+    color: var(--tertiary-color);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 25px;
+    font-weight: 700;
     text-decoration: none;
 }
+
+.logo span {
+    color: var(--accent-color);
+}
+
+.list,
+.list li {
+    list-style: none;
+}
+
 .list {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 16px;
-    list-style: none;
+    gap: 28px;
 }
+
 .list a {
     color: var(--tertiary-color);
     font-size: 14px;
-    font-weight: bold;
+    font-weight: 600;
     text-decoration: none;
-    transition: all 0.3s ease;
+    transition: color 0.2s ease;
 }
+
 .list a:hover {
     color: var(--accent-color);
 }
-.btn {
+
+.list a[aria-current="page"] {
     color: var(--accent-color);
-    background: transparent;
-    width: 42px;
-    height: 42px;
-    border: none;
-    font-size: 20px;
-    cursor: pointer;
+}
+
+.header-cta {
+    padding: 11px 16px;
+    color: var(--primary-color);
+    background: var(--accent-color);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.header-cta:hover {
+    background: var(--tertiary-color);
+}
+
+#header a:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    #header {
+        min-height: 64px;
+        padding: 12px 20px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    #header nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .list {
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .list a {
+        font-size: 13px;
+    }
+
+    .header-cta {
+        margin-left: auto;
+        padding: 9px 12px;
+        font-size: 12px;
+    }
 }

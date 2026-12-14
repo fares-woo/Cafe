@@ -1,23 +1,88 @@
 .hero {
-    height: calc(100vh - 70px);
-    padding: 0 16px;
+    min-height: min(720px, calc(100svh - 70px));
+    padding: 88px max(24px, calc((100% - 1200px) / 2));
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    gap: 4px;
+    gap: 16px;
+    background:
+        radial-gradient(ellipse at 82% 45%, rgba(230, 189, 119, 0.26), transparent 30%),
+        linear-gradient(110deg, var(--primary-background) 0%, #f3ead9 100%);
+}
+
+.hero-eyebrow,
+.section-eyebrow {
+    color: var(--tertiary-background);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
 }
 
 .hero h1 {
     color: var(--primary-color);
-    max-width: 600px;
-    font-size: 72px;
+    max-width: 740px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(52px, 8vw, 96px);
     font-weight: bold;
-    line-height: 1.05;
-    text-transform: uppercase;
+    line-height: 0.98;
 }
+
 .hero p {
     color: var(--secondary-color);
-    max-width: 600px;
-    line-height: 1.4;
+    max-width: 570px;
+    line-height: 1.7;
+}
+
+.hero-button {
+    min-height: 50px;
+    margin-top: 8px;
+    padding: 0 22px;
+    color: var(--tertiary-color);
+    background: var(--secondary-background);
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.hero-button:hover {
+    background: var(--tertiary-background);
+    transform: translateY(-2px);
+}
+
+.hero-button:focus-visible {
+    outline: 3px solid var(--tertiary-background);
+    outline-offset: 4px;
+}
+
+#product {
+    padding-top: 70px;
+}
+
+.section-heading {
+    width: min(100% - 48px, 1200px);
+    margin: 0 auto 28px;
+}
+
+.section-heading h2 {
+    margin-top: 8px;
+    color: var(--primary-color);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(32px, 4vw, 48px);
+}
+
+@media (max-width: 640px) {
+    .hero {
+        min-height: 560px;
+        padding: 72px 24px;
+    }
+
+    #product {
+        padding-top: 52px;
+    }
 }

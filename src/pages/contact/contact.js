@@ -9,7 +9,7 @@ contact.innerHTML = `
                 Have a question, want to plan a visit, or simply want to say hello?
                 Drop us a note or stop by for a cup.
             </p>
-            <a class="contact-scroll-link" href="src/pages/contact/contact.html#contact-details">
+            <a class="contact-scroll-link" href="#contact-details">
                 Find our cafe <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
             </a>
         </div>

@@ -31,6 +31,7 @@ footer.innerHTML = `
             <ul class="footer-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="src/pages/menu/menu.html">Our coffee</a></li>
+                <li><a href="src/pages/about/about.html">Our story</a></li>
                 <li><a href="src/pages/contact/contact.html#footer-contact">Contact</a></li>
             </ul>
         </nav>

@@ -8,9 +8,11 @@
     <link rel="stylesheet" href="src/style.css" />
     <link rel="stylesheet" href="src/components/header.css" />
     <link rel="stylesheet" href="src/components/filter.css" />
+    <link rel="stylesheet" href="src/product.css" />
     <link rel="stylesheet" href="src/pages/menu/menu.css" />
     <link rel="stylesheet" href="src/components/footer.css" />
-    <title>Menu</title>
+    <meta name="description" content="Explore freshly prepared coffee, tea, and pastries at Cafe.">
+    <title>Menu | Cafe</title>
 </head>
 <body>
     <header id="header">
@@ -20,7 +22,13 @@
         <section id="filter">
             <script src="src/components/filter.js"></script>
         </section>
-        <section id="menu">
+        <section id="menu" aria-labelledby="menu-title">
+            <div class="menu-heading">
+                <p class="section-eyebrow">Good things, made fresh</p>
+                <h1 id="menu-title">The menu</h1>
+                <p>Find your new favorite, from the first sip to the last bite.</p>
+            </div>
+            <script src="src/data/products.js"></script>
             <script src="src/pages/menu/menu.js"></script>
         </section>
     </main>

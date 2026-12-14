@@ -7,22 +7,24 @@ const routes = {
 };
 
 header.innerHTML = `
-    <a class="logo" href="${routes.Home}">Logo</a>
-    <ul class="list"></ul>
-    <button class="btn" type="button" aria-label="Shopping cart">
-        <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
-    </button>
+    <a class="logo" href="${routes.Home}" aria-label="Cafe home">Cafe<span>.</span></a>
+    <nav aria-label="Main navigation">
+        <ul class="list"></ul>
+    </nav>
+    <a class="header-cta" href="${routes.Menu}">Order a coffee</a>
 `;
 
-const list = document.querySelector(".list");
+const list = header.querySelector(".list");
+const currentPage = window.location.pathname;
 
-const content = Object.keys(routes);
-content.forEach((item) => {
+Object.entries(routes).forEach(([item, route]) => {
     const li = document.createElement("li");
-
     const a = document.createElement("a");
     a.textContent = item;
-    a.href = routes[item];
+    a.href = route;
+    if (new URL(route, document.baseURI).pathname === currentPage) {
+        a.setAttribute("aria-current", "page");
+    }
 
     li.append(a);
     list.append(li);
